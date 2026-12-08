@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClearWave | Pressure Washing & Exterior Cleaning</title>
+<meta name="description" content="Professional pressure washing for homes, driveways, patios and commercial properties.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#087eaa;--navy:#082b40;--light:#eaf7fb;--ink:#102b3b;--muted:#607582}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}
+header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 15px #092d4010}
+.logo{font-family:Manrope,sans-serif;font-size:22px;font-weight:800;color:var(--navy);letter-spacing:-1px}
+.logo span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:14px 22px;background:var(--blue);color:white;border-radius:5px;font-size:12px;font-weight:800;letter-spacing:.5px;transition:.2s}
+.btn:hover{background:var(--navy);transform:translateY(-2px)}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(5,34,52,.88),rgba(5,34,52,.25)),url('https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=1900&q=90') center/cover;display:flex;align-items:center;padding:80px 9%;color:#fff}
+.hero-content{max-width:650px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:800;color:#68d5f1;margin-bottom:20px}
+h1,h2,h3{font-family:Manrope,sans-serif}
+h1{font-size:clamp(43px,6vw,76px);line-height:1.08;font-weight:800;letter-spacing:-2px;margin-bottom:22px}
+.hero p{font-size:15px;line-height:1.8;color:#e1edf2;max-width:490px;margin-bottom:30px}
+.hero .btn{background:#52c8e8;color:var(--navy)}
+.trust{display:flex;justify-content:center;gap:60px;flex-wrap:wrap;padding:27px 5%;background:var(--navy);color:white;text-align:center}
+.trust strong{display:block;font-size:14px}
+.trust span{font-size:11px;color:#b8d1dc}
+section{padding:88px 8%}
+.section-head{text-align:center;max-width:650px;margin:0 auto 48px}
+.section-head .eyebrow{color:var(--blue)}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.15;letter-spacing:-1px;margin-bottom:15px}
+.section-head p{font-size:14px;line-height:1.8;color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{border:1px solid #e6edf0;border-radius:7px;overflow:hidden;background:#fff;transition:.25s}
+.service:hover{transform:translateY(-6px);box-shadow:0 15px 35px #082b4014}
+.service img{width:100%;height:220px;object-fit:cover;display:block}
+.service-content{padding:24px}
+.service h3{font-size:19px;margin-bottom:10px}
+.service p{font-size:13px;line-height:1.75;color:var(--muted)}
+.service a{display:inline-block;margin-top:18px;color:var(--blue);font-size:12px;font-weight:800}
+.about{background:var(--light);display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about img{width:100%;height:440px;object-fit:cover;border-radius:6px}
+.about .eyebrow{color:var(--blue)}
+.about p{font-size:14px;line-height:1.9;color:var(--muted);margin:17px 0 25px}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:25px 0}
+.point{font-size:13px;font-weight:700}
+.point span{color:var(--blue);margin-right:8px}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.step{padding:25px}
+.number{width:52px;height:52px;border-radius:50%;background:var(--light);color:var(--blue);font-weight:800;display:grid;place-items:center;margin:0 auto 18px}
+.step h3{font-size:18px;margin-bottom:10px}
+.step p{font-size:13px;line-height:1.7;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:5px}
+.gallery img:first-child{grid-row:span 2;height:100%}
+.cta{background:linear-gradient(110deg,#082b40,#087eaa);text-align:center;color:#fff;padding:85px 20px}
+.cta p{font-size:14px;color:#d9edf4;margin:15px auto 26px}
+.cta .btn{background:#fff;color:var(--navy)}
+.contact{background:#f6fafb}
+.contact-wrap{max-width:720px;margin:auto}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,select,textarea{width:100%;padding:15px;border:1px solid #dce7eb;border-radius:4px;background:white;font:13px 'DM Sans',sans-serif}
+textarea{grid-column:1/-1;min-height:120px;resize:vertical}
+form button{border:0;cursor:pointer;grid-column:1/-1}
+footer{background:#061f2e;color:white;padding:35px 8%;display:flex;justify-content:space-between;gap:20px;font-size:12px}
+footer span{color:#a9c1cc}
+@media(max-width:760px){
+header{height:68px;padding:0 5%}
+.logo{font-size:18px}
+nav{gap:14px;font-size:11px}
+nav a:nth-child(2),nav a:nth-child(3){display:none}
+header .btn{padding:11px 12px;font-size:10px}
+.hero{min-height:560px;padding:65px 7%}
+section{padding:65px 6%}
+.trust{gap:25px}
+.services{grid-template-columns:1fr}
+.service img{height:230px}
+.about{grid-template-columns:1fr;gap:30px}
+.about img{height:290px}
+.process{grid-template-columns:1fr;gap:5px}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img,.gallery img:first-child{height:180px;grid-row:auto}
+.gallery img:first-child{grid-column:1/-1;height:230px}
+footer{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="#">CLEAR<span>WAVE</span></a>
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#process">Process</a>
+<a href="#contact">Contact</a>
+</nav>
+<a href="#contact" class="btn">GET A QUOTE</a>
+</header>
+
+<main>
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">PROFESSIONAL EXTERIOR CLEANING</div>
+<h1>Bring Back the Clean. Make It Shine.</h1>
+<p>Powerful exterior cleaning for driveways, patios, siding and outdoor spaces. Give your property the fresh look it deserves.</p>
+<a href="#contact" class="btn">REQUEST A FREE QUOTE →</a>
+</div>
+</section>
+
+<div class="trust">
+<div><strong>Residential</strong><span>Home exterior cleaning</span></div>
+<div><strong>Commercial</strong><span>Business property care</span></div>
+<div><strong>Detail Focused</strong><span>Care in every clean</span></div>
+<div><strong>Easy Booking</strong><span>Simple quote requests</span></div>
+</div>
+
+<section id="services">
+<div class="section-head">
+<div class="eyebrow">WHAT WE CLEAN</div>
+<h2>A fresh look starts on the outside.</h2>
+<p>From everyday dirt to built-up grime, our exterior cleaning services help refresh the surfaces around your property.</p>
+</div>
+<div class="services">
+<article class="service">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Clean residential home exterior">
+<div class="service-content">
+<h3>House Washing</h3>
+<p>Refresh your home's exterior with a careful cleaning approach suited to the surface.</p>
+<a href="#contact">REQUEST SERVICE →</a>
+</div>
+</article>
+<article class="service">
+<img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=900&q=85" alt="Clean outdoor driveway">
+<div class="service-content">
+<h3>Driveway Cleaning</h3>
+<p>Give your driveway and walkways a cleaner, brighter appearance.</p>
+<a href="#contact">REQUEST SERVICE →</a>
+</div>
+</article>
+<article class="service">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Outdoor patio area">
+<div class="service-content">
+<h3>Patio & Deck Cleaning</h3>
+<p>Help restore outdoor living areas so they look more inviting and well maintained.</p>
+<a href="#contact">REQUEST SERVICE →</a>
+</div>
+</article>
+</div>
+</section>
+
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=1100&q=85" alt="Exterior cleaning work">
+<div>
+<div class="eyebrow">WHY CLEARWAVE</div>
+<h2>Clean surfaces. Better first impressions.</h2>
+<p>Your property's exterior is the first thing people see. ClearWave is built around making exterior cleaning simple, professional and convenient.</p>
+<p>We focus on understanding the surface, choosing an appropriate cleaning approach and paying attention to the details.</p>
+<div class="points">
+<div class="point"><span>✓</span>Careful service</div>
+<div class="point"><span>✓</span>Clear communication</div>
+<div class="point"><span>✓</span>Residential & commercial</div>
+<div class="point"><span>✓</span>Simple quote process</div>
+</div>
+<a href="#contact" class="btn">LET'S TALK →</a>
+</div>
+</section>
+
+<section id="process">
+<div class="section-head">
+<div class="eyebrow">HOW IT WORKS</div>
+<h2>Three simple steps.</h2>
+<p>Getting your exterior cleaning project started doesn't need to be complicated.</p>
+</div>
+<div class="process">
+<div class="step">
+<div class="number">01</div>
+<h3>Tell Us What You Need</h3>
+<p>Share your property details and the surfaces you'd like cleaned.</p>
+</div>
+<div class="step">
+<div class="number">02</div>
+<h3>Get Your Quote</h3>
+<p>We'll review your request and discuss the project and pricing.</p>
+</div>
+<div class="step">
+<div class="number">03</div>
+<h3>Enjoy the Refresh</h3>
+<p>Schedule your service and get ready for a cleaner-looking property.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-head">
+<div class="eyebrow">THE CLEARWAVE LOOK</div>
+<h2>Make the outside feel new again.</h2>
+<p>A few examples of the clean, welcoming spaces we're inspired by.</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Home exterior">
+<img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=700&q=85" alt="Driveway">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=85" alt="Patio">
+<img src="https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=700&q=85" alt="Cleaning">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=85" alt="Exterior home">
+</div>
+</section>
+
+<section class="cta">
+<div class="eyebrow">YOUR PROPERTY DESERVES IT</div>
+<h2>Ready for a cleaner exterior?</h2>
+<p>Tell us about your project and request a quote today.</p>
+<a href="#contact" class="btn">GET YOUR FREE QUOTE →</a>
+</section>
+
+<section class="contact" id="contact">
+<div class="contact-wrap">
+<div class="section-head">
+<div class="eyebrow">CONTACT CLEARWAVE</div>
+<h2>Let's get your project started.</h2>
+<p>Fill in the details below. We'll be ready to discuss your cleaning needs.</p>
+</div>
+<form id="quoteForm">
+<input type="text" placeholder="Your name" required>
+<input type="email" placeholder="Email address" required>
+<input type="tel" placeholder="Phone number">
+<select required>
+<option value="">Select a service</option>
+<option>House Washing</option>
+<option>Driveway Cleaning</option>
+<option>Patio & Deck Cleaning</option>
+<option>Commercial Cleaning</option>
+<option>Other</option>
+</select>
+<textarea placeholder="Tell us about your property and cleaning needs"></textarea>
+<button type="submit" class="btn">SEND QUOTE REQUEST →</button>
+</form>
+<p id="formMessage" style="font-size:12px;margin-top:15px;color:#607582"></p>
+</div>
+</section>
+</main>
+
+<footer>
+<div><strong>CLEARWAVE EXTERIOR CLEANING</strong><br><span>A brighter look starts outside.</span></div>
+<div>© 2026 ClearWave. <span>All rights reserved.</span></div>
+</footer>
+
+<script>
+document.getElementById("quoteForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("formMessage").textContent="Thanks for reaching out! This demo form is not connected to a real inbox yet.";
+});
+</script>
+
+</body>
+</html>
